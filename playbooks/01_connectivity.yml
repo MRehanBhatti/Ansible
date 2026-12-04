@@ -1,0 +1,16 @@
+---
+- name: Lab 1 - Validate Ansible connectivity and gather ECS facts
+  hosts: ecs
+  gather_facts: true
+  tasks:
+    - name: Ansible ping test (tests module execution, not ICMP)
+      ansible.builtin.ping:
+
+    - name: Display system facts
+      ansible.builtin.debug:
+        msg:
+          - "Target host: {{ inventory_hostname }}"
+          - "ECS hostname: {{ ansible_facts['hostname'] }}"
+          - "OS: {{ ansible_facts['distribution'] }} {{ ansible_facts['distribution_version'] }}"
+          - "Architecture: {{ ansible_facts['architecture'] }}"
+          - "Student: {{ student_name }} ({{ student_id }})"

@@ -1,0 +1,11 @@
+{
+  "application": {{ app_title | to_json }},
+  "student": {{ student_name | to_json }},
+  "student_id": {{ student_id | to_json }},
+  "version": {{ app_version | to_json }},
+  "environment": {{ deployment_environment | to_json }},
+  "hostname": {{ ansible_facts['hostname'] | to_json }},
+  "os": {{ (ansible_facts['distribution'] ~ ' ' ~ ansible_facts['distribution_version']) | to_json }},
+  "managed_by": "Ansible",
+  "container_platform": "Docker"
+}

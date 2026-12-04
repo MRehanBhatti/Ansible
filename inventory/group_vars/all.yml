@@ -1,0 +1,13 @@
+---
+# EDIT THESE SETTINGS. Save, then rerun the playbook.
+student_name: "Your Name"
+student_id: "HCCDP-001"
+app_title: "KICS CloudOps Automation Portal"
+app_version: "v1.0.0"
+deployment_environment: "Huawei Cloud ECS Lab"
+app_message: "My first automated Docker deployment using Ansible!"
+app_port: 8080
+app_dir: /opt/kics-cloudops
+container_name: kics-cloudops-portal
+# Keep the image tag fixed during class for consistent results.
+nginx_image: nginx:stable-alpine
